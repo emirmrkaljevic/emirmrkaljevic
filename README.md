@@ -6,24 +6,6 @@
 
 <sub>The screen is <a href="https://emirmrkaljevic.github.io/panelos-site/">PanelOS</a>, the Windows app I'm building for the small USB screens people put in PC cases. Here it shows my GitHub numbers instead of CPU temps, rendered every morning with the app's own theme code. The bottom row links out.</sub>
 
-<p align="center"><a href="https://skintoscan.com/#packages"><img src=".github/assets/skintoscan-support.svg" width="684" alt="Support my open-source work: get a SkinToScan pack"></a><br><sub>If you find this useful, you can support me by getting a SkinToScan pack, my other project. It's a one-time purchase that directly funds my open-source work.</sub></p>
-<p align="center"><a href="https://skintoscan.com/checkout/?add-to-cart=138"><img src=".github/assets/skintoscan-pack-1.svg" width="220" alt="Buy Single Picture Check, €4.49"></a> <a href="https://skintoscan.com/checkout/?add-to-cart=139"><img src=".github/assets/skintoscan-pack-5.svg" width="220" alt="Buy 5 Picture Pack, €19.99 (popular)"></a> <a href="https://skintoscan.com/checkout/?add-to-cart=140"><img src=".github/assets/skintoscan-pack-15.svg" width="220" alt="Buy 15 Picture Pack, €54.99"></a></p>
-
-### What I run
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://hatt.at"><img src="./assets/hatt.jpg" width="100%" alt="hatt.at homepage" /></a>
-      <p><b><a href="https://hatt.at">HATT</a></b><br />My product studio. Focused software for operations, funding and health work, the kind that's too complex to live in spreadsheets.</p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://skintoscan.com"><img src="./assets/skintoscan.jpg" width="100%" alt="skintoscan.com homepage" /></a>
-      <p><b><a href="https://skintoscan.com">Skin to Scan</a></b><br />Upload a photo of a mole and a CNN gives you a screening result. It's for awareness, not a diagnosis, and it tells you that. I founded it and built it.</p>
-    </td>
-  </tr>
-</table>
-
 ### On the side
 
 - **[PanelOS](https://emirmrkaljevic.github.io/panelos-site/)**: the app on that screen. It drives the small USB screens people put in PC cases: temps, load, and whatever Spotify is playing.
@@ -59,15 +41,15 @@
 
 ### Contributions
 
-- **[uutils coreutils](https://github.com/uutils/coreutils)** (Rust rewrite of GNU coreutils): [30 merged PRs](https://github.com/uutils/coreutils/pulls?q=is%3Apr+author%3Aemirmrkaljevic+is%3Amerged), [37 bugs](https://github.com/uutils/coreutils/issues?q=is%3Aissue+author%3Aemirmrkaljevic) found with [behave](https://github.com/emirmrkaljevic/behave).
-- **[ESPnet](https://github.com/espnet/espnet)** (CMU speech toolkit): [9 merged PRs](https://github.com/espnet/espnet/pulls?q=is%3Apr+author%3Aemirmrkaljevic+is%3Amerged), `use_sdpa` support and attention fixes.
-- **[Trafilatura](https://github.com/adbar/trafilatura)** (Python web text extraction): [4 merged PRs](https://github.com/adbar/trafilatura/pulls?q=is%3Apr+author%3Aemirmrkaljevic+is%3Amerged), extraction and parsing fixes.
-- **[uutils diffutils](https://github.com/uutils/diffutils)** (Rust rewrite of GNU diffutils): [4 merged PRs](https://github.com/uutils/diffutils/pulls?q=is%3Apr+author%3Aemirmrkaljevic+is%3Amerged), GNU compatibility fixes.
-- **[webvtt-py](https://github.com/glut23/webvtt-py)** (WebVTT captions for Python): [3 merged PRs](https://github.com/glut23/webvtt-py/pulls?q=is%3Apr+author%3Aemirmrkaljevic+is%3Amerged), caption parsing fixes.
-- **[uutils procps](https://github.com/uutils/procps)** (Rust rewrite of procps): [2 merged PRs](https://github.com/uutils/procps/pulls?q=is%3Apr+author%3Aemirmrkaljevic+is%3Amerged), sysctl flag handling and pmap `-XX`.
-- **[uutils sed](https://github.com/uutils/sed)** (Rust rewrite of GNU sed): [1 merged PR](https://github.com/uutils/sed/pulls?q=is%3Apr+author%3Aemirmrkaljevic+is%3Amerged), comment parsing after a command.
-- **[uutils findutils](https://github.com/uutils/findutils)** (Rust rewrite of GNU findutils): [2 merged PRs](https://github.com/uutils/findutils/pulls?q=is%3Apr+author%3Aemirmrkaljevic+is%3Amerged), xargs `-I` handling.
-- **[Kando](https://github.com/kando-menu/kando)** (cross-platform pie menu): [1 merged PR](https://github.com/kando-menu/kando/pulls?q=is%3Apr+author%3Aemirmrkaljevic+is%3Amerged).
+- [uutils coreutils](https://github.com/uutils/coreutils) · [30 merged PRs](https://github.com/uutils/coreutils/pulls?q=is%3Apr+author%3Aemirmrkaljevic+is%3Amerged) · [38 bugs](https://github.com/uutils/coreutils/issues?q=is%3Aissue+author%3Aemirmrkaljevic) found with [behave](https://github.com/emirmrkaljevic/behave)
+- [ESPnet](https://github.com/espnet/espnet) · [9 merged PRs](https://github.com/espnet/espnet/pulls?q=is%3Apr+author%3Aemirmrkaljevic+is%3Amerged)
+- [Trafilatura](https://github.com/adbar/trafilatura) · [4 merged PRs](https://github.com/adbar/trafilatura/pulls?q=is%3Apr+author%3Aemirmrkaljevic+is%3Amerged)
+- [uutils diffutils](https://github.com/uutils/diffutils) · [4 merged PRs](https://github.com/uutils/diffutils/pulls?q=is%3Apr+author%3Aemirmrkaljevic+is%3Amerged)
+- [webvtt-py](https://github.com/glut23/webvtt-py) · [3 merged PRs](https://github.com/glut23/webvtt-py/pulls?q=is%3Apr+author%3Aemirmrkaljevic+is%3Amerged)
+- [uutils procps](https://github.com/uutils/procps) · [2 merged PRs](https://github.com/uutils/procps/pulls?q=is%3Apr+author%3Aemirmrkaljevic+is%3Amerged)
+- [uutils findutils](https://github.com/uutils/findutils) · [2 merged PRs](https://github.com/uutils/findutils/pulls?q=is%3Apr+author%3Aemirmrkaljevic+is%3Amerged)
+- [uutils sed](https://github.com/uutils/sed) · [1 merged PR](https://github.com/uutils/sed/pulls?q=is%3Apr+author%3Aemirmrkaljevic+is%3Amerged)
+- [Kando](https://github.com/kando-menu/kando) · [1 merged PR](https://github.com/kando-menu/kando/pulls?q=is%3Apr+author%3Aemirmrkaljevic+is%3Amerged)
 
 <details>
 <summary>Curated lists (33)</summary>
@@ -108,6 +90,24 @@
 - **[awesome-cad-agent](https://github.com/mlightcad/awesome-cad-agent)**: 1 merged ([#1](https://github.com/mlightcad/awesome-cad-agent/pull/1)), mesh2cad.
 </details>
 
+### Beyond open source
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://hatt.at"><img src="./assets/hatt.jpg" width="100%" alt="hatt.at homepage" /></a>
+      <p><b><a href="https://hatt.at">HATT</a></b><br />independent product studio</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://skintoscan.com"><img src="./assets/skintoscan.jpg" width="100%" alt="skintoscan.com homepage" /></a>
+      <p><b><a href="https://skintoscan.com">SkinToScan</a></b><br />machine learning for skin cancer screening</p>
+    </td>
+  </tr>
+</table>
+
 ---
 
 [LinkedIn](https://www.linkedin.com/in/emirmrkaljevic) · [dev.to](https://dev.to/emirmrkaljevic) · [hatt.at](https://hatt.at) · [skintoscan.com](https://skintoscan.com) · [PanelOS](https://emirmrkaljevic.github.io/panelos-site/)
+
+<p align="center"><a href="https://skintoscan.com/#packages"><img src=".github/assets/skintoscan-support.svg" width="684" alt="Support my open-source work: get a SkinToScan pack"></a><br><sub>If you find this useful, you can support me by getting a SkinToScan pack, my other project. It's a one-time purchase that directly funds my open-source work.</sub></p>
+<p align="center"><a href="https://skintoscan.com/checkout/?add-to-cart=138"><img src=".github/assets/skintoscan-pack-1.svg" width="220" alt="Buy Single Picture Check, €4.49"></a> <a href="https://skintoscan.com/checkout/?add-to-cart=139"><img src=".github/assets/skintoscan-pack-5.svg" width="220" alt="Buy 5 Picture Pack, €19.99 (popular)"></a> <a href="https://skintoscan.com/checkout/?add-to-cart=140"><img src=".github/assets/skintoscan-pack-15.svg" width="220" alt="Buy 15 Picture Pack, €54.99"></a></p>

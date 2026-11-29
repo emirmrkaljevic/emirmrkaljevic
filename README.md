@@ -39,17 +39,79 @@
   </tr>
 </table>
 
-### Contributions
-
-- [uutils coreutils](https://github.com/uutils/coreutils) · [30 merged PRs](https://github.com/uutils/coreutils/pulls?q=is%3Apr+author%3Aemirmrkaljevic+is%3Amerged) · [38 bugs](https://github.com/uutils/coreutils/issues?q=is%3Aissue+author%3Aemirmrkaljevic) found with [behave](https://github.com/emirmrkaljevic/behave)
-- [ESPnet](https://github.com/espnet/espnet) · [9 merged PRs](https://github.com/espnet/espnet/pulls?q=is%3Apr+author%3Aemirmrkaljevic+is%3Amerged)
-- [Trafilatura](https://github.com/adbar/trafilatura) · [4 merged PRs](https://github.com/adbar/trafilatura/pulls?q=is%3Apr+author%3Aemirmrkaljevic+is%3Amerged)
-- [uutils diffutils](https://github.com/uutils/diffutils) · [4 merged PRs](https://github.com/uutils/diffutils/pulls?q=is%3Apr+author%3Aemirmrkaljevic+is%3Amerged)
-- [webvtt-py](https://github.com/glut23/webvtt-py) · [3 merged PRs](https://github.com/glut23/webvtt-py/pulls?q=is%3Apr+author%3Aemirmrkaljevic+is%3Amerged)
-- [uutils procps](https://github.com/uutils/procps) · [2 merged PRs](https://github.com/uutils/procps/pulls?q=is%3Apr+author%3Aemirmrkaljevic+is%3Amerged)
-- [uutils findutils](https://github.com/uutils/findutils) · [2 merged PRs](https://github.com/uutils/findutils/pulls?q=is%3Apr+author%3Aemirmrkaljevic+is%3Amerged)
-- [uutils sed](https://github.com/uutils/sed) · [1 merged PR](https://github.com/uutils/sed/pulls?q=is%3Apr+author%3Aemirmrkaljevic+is%3Amerged)
-- [Kando](https://github.com/kando-menu/kando) · [1 merged PR](https://github.com/kando-menu/kando/pulls?q=is%3Apr+author%3Aemirmrkaljevic+is%3Amerged)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Upstream contributions</h3>
+      <p>Fixes and compatibility improvements in established open-source projects.</p>
+      <p>
+        <a href="https://github.com/uutils/coreutils">uutils coreutils</a>
+        <a href="https://github.com/uutils/coreutils/pulls?q=is%3Apr+author%3Aemirmrkaljevic+is%3Amerged"><img src="https://img.shields.io/badge/30_merged_PRs-3d444d?style=flat" alt="30 merged PRs" /></a><br />
+        <sub><a href="https://github.com/uutils/coreutils/issues?q=is%3Aissue+author%3Aemirmrkaljevic">38 bugs</a> found with <a href="https://github.com/emirmrkaljevic/behave">behave</a></sub>
+      </p>
+      <p>
+        <a href="https://github.com/espnet/espnet">ESPnet</a>
+        <a href="https://github.com/espnet/espnet/pulls?q=is%3Apr+author%3Aemirmrkaljevic+is%3Amerged"><img src="https://img.shields.io/badge/9_merged_PRs-3d444d?style=flat" alt="9 merged PRs" /></a>
+      </p>
+      <p>
+        <a href="https://github.com/adbar/trafilatura">Trafilatura</a>
+        <a href="https://github.com/adbar/trafilatura/pulls?q=is%3Apr+author%3Aemirmrkaljevic+is%3Amerged"><img src="https://img.shields.io/badge/4_merged_PRs-3d444d?style=flat" alt="4 merged PRs" /></a>
+      </p>
+      <details>
+        <summary>View all contributions</summary>
+        <p>
+          <a href="https://github.com/uutils/diffutils">uutils diffutils</a>
+          <a href="https://github.com/uutils/diffutils/pulls?q=is%3Apr+author%3Aemirmrkaljevic+is%3Amerged"><img src="https://img.shields.io/badge/4_merged_PRs-3d444d?style=flat" alt="4 merged PRs" /></a>
+        </p>
+        <p>
+          <a href="https://github.com/glut23/webvtt-py">webvtt-py</a>
+          <a href="https://github.com/glut23/webvtt-py/pulls?q=is%3Apr+author%3Aemirmrkaljevic+is%3Amerged"><img src="https://img.shields.io/badge/3_merged_PRs-3d444d?style=flat" alt="3 merged PRs" /></a>
+        </p>
+        <p>
+          <a href="https://github.com/uutils/procps">uutils procps</a>
+          <a href="https://github.com/uutils/procps/pulls?q=is%3Apr+author%3Aemirmrkaljevic+is%3Amerged"><img src="https://img.shields.io/badge/2_merged_PRs-3d444d?style=flat" alt="2 merged PRs" /></a>
+        </p>
+        <p>
+          <a href="https://github.com/uutils/findutils">uutils findutils</a>
+          <a href="https://github.com/uutils/findutils/pulls?q=is%3Apr+author%3Aemirmrkaljevic+is%3Amerged"><img src="https://img.shields.io/badge/2_merged_PRs-3d444d?style=flat" alt="2 merged PRs" /></a>
+        </p>
+        <p>
+          <a href="https://github.com/uutils/sed">uutils sed</a>
+          <a href="https://github.com/uutils/sed/pulls?q=is%3Apr+author%3Aemirmrkaljevic+is%3Amerged"><img src="https://img.shields.io/badge/1_merged_PR-3d444d?style=flat" alt="1 merged PR" /></a>
+        </p>
+        <p>
+          <a href="https://github.com/kando-menu/kando">Kando</a>
+          <a href="https://github.com/kando-menu/kando/pulls?q=is%3Apr+author%3Aemirmrkaljevic+is%3Amerged"><img src="https://img.shields.io/badge/1_merged_PR-3d444d?style=flat" alt="1 merged PR" /></a>
+        </p>
+      </details>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Beyond open source</h3>
+      <table>
+        <tr>
+          <td width="84" valign="top">
+            <a href="https://hatt.at"><img src="./assets/hatt.jpg" width="76" alt="HATT" /></a>
+          </td>
+          <td valign="middle">
+            <b><a href="https://hatt.at">HATT</a></b><br />
+            <sub>Independent product studio</sub>
+          </td>
+        </tr>
+      </table>
+      <table>
+        <tr>
+          <td width="84" valign="top">
+            <a href="https://skintoscan.com"><img src="./assets/skintoscan.jpg" width="76" alt="SkinToScan" /></a>
+          </td>
+          <td valign="middle">
+            <b><a href="https://skintoscan.com">SkinToScan</a></b><br />
+            <sub>Machine learning for skin cancer screening</sub>
+          </td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
 
 <details>
 <summary>Curated lists (33)</summary>
@@ -89,21 +151,6 @@
 - **[awesome-cad](https://github.com/mlightcad/awesome-cad)**: 1 merged ([#27](https://github.com/mlightcad/awesome-cad/pull/27)), mesh2cad.
 - **[awesome-cad-agent](https://github.com/mlightcad/awesome-cad-agent)**: 1 merged ([#1](https://github.com/mlightcad/awesome-cad-agent/pull/1)), mesh2cad.
 </details>
-
-### Beyond open source
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://hatt.at"><img src="./assets/hatt.jpg" width="100%" alt="hatt.at homepage" /></a>
-      <p><b><a href="https://hatt.at">HATT</a></b><br />independent product studio</p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://skintoscan.com"><img src="./assets/skintoscan.jpg" width="100%" alt="skintoscan.com homepage" /></a>
-      <p><b><a href="https://skintoscan.com">SkinToScan</a></b><br />machine learning for skin cancer screening</p>
-    </td>
-  </tr>
-</table>
 
 ---
 

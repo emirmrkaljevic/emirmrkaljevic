@@ -127,4 +127,4 @@
 
 ---
 
-[LinkedIn](https://www.linkedin.com/in/emirmrkaljevic) · [dev.to](https://dev.to/emirmrkaljevic) · [hatt.at](https://hatt.at) · [skintoscan.com](https://skintoscan.com) · [apify.com/tinyrex](https://apify.com/tinyrex) · [PanelOS](https://emirmrkaljevic.github.io/panelos-site/)
+[LinkedIn](https://www.linkedin.com/in/emirmrkaljevic) · [dev.to](https://dev.to/emirmrkaljevic) · [hatt.at](https://hatt.at) · [skintoscan.com](https://skintoscan.com) · [PanelOS](https://emirmrkaljevic.github.io/panelos-site/)

@@ -45,26 +45,14 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/emirmrkaljevic/iotaudit"><img src="./assets/projects/iotaudit.jpg" width="100%" alt="iotaudit anonymized sample report with an A to F grade" /></a>
-      <p><b><a href="https://github.com/emirmrkaljevic/iotaudit">iotaudit</a></b> <a href="https://github.com/emirmrkaljevic/iotaudit/stargazers"><img src="https://img.shields.io/github/stars/emirmrkaljevic/iotaudit?style=flat&label=%E2%98%85&color=d4a843" alt="stars" /></a><br />
-      audit your own smart-home devices (who they talk to, encryption, open ports, idle uploads, A to F grade report). CLI and MCP server.</p>
-    </td>
-    <td width="50%" valign="top">
       <a href="https://github.com/emirmrkaljevic/behave"><img src="./assets/projects/behave.jpg" width="100%" alt="behave terminal demo: probing jq and diffing gojq" /></a>
       <p><b><a href="https://github.com/emirmrkaljevic/behave">behave</a></b> <a href="https://github.com/emirmrkaljevic/behave/stargazers"><img src="https://img.shields.io/github/stars/emirmrkaljevic/behave?style=flat&label=%E2%98%85&color=d4a843" alt="stars" /></a><br />
       records how a CLI behaves (flags, stdin, exit codes, edge cases) so you can check that your Rust or Go rewrite does the same. Go, CLI and MCP server.</p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/emirmrkaljevic/shrinkwatch-eu"><img src="./assets/projects/shrinkwatch-eu.jpg" width="100%" alt="ShrinkWatch EU on a fictional demo product, showing a shrinkflation warning" /></a>
-      <p><b><a href="https://github.com/emirmrkaljevic/shrinkwatch-eu">shrinkwatch-eu</a></b><br />
-      a Chrome and Firefox extension that shows price per kg or litre and flags shrinkflation on EU and Balkan supermarket shops (<a href="https://github.com/emirmrkaljevic/shrinkwatch-eu/releases/tag/v0.3.17">v0.3.17</a>, Edeka DE). <a href="https://addons.mozilla.org/en-US/firefox/addon/shrinkwatch-eu/">Firefox Add-ons</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/emirmrkaljevic/truediscount"><img src="./assets/projects/truediscount.jpg" width="100%" alt="truediscount on a demo product, flagging an inflated discount with a 30-day price graph" /></a>
-      <p><b><a href="https://github.com/emirmrkaljevic/truediscount">truediscount</a></b><br />
-      a Chrome and Firefox extension that checks if a shop discount is real against the last 30 days (EU Omnibus). Price graph, watchlist, data stays in the browser (v0.13.4). <a href="https://addons.mozilla.org/en-US/firefox/addon/truediscount/">Firefox Add-ons</a></p>
+      <a href="https://github.com/emirmrkaljevic/iotaudit"><img src="./assets/projects/iotaudit.jpg" width="100%" alt="iotaudit anonymized sample report with an A to F grade" /></a>
+      <p><b><a href="https://github.com/emirmrkaljevic/iotaudit">iotaudit</a></b> <a href="https://github.com/emirmrkaljevic/iotaudit/stargazers"><img src="https://img.shields.io/github/stars/emirmrkaljevic/iotaudit?style=flat&label=%E2%98%85&color=d4a843" alt="stars" /></a><br />
+      audit your own smart-home devices (who they talk to, encryption, open ports, idle uploads, A to F grade report). CLI and MCP server.</p>
     </td>
   </tr>
 </table>
@@ -82,7 +70,7 @@
 - **[Kando](https://github.com/kando-menu/kando)** (cross-platform pie menu): [1 merged PR](https://github.com/kando-menu/kando/pulls?q=is%3Apr+author%3Aemirmrkaljevic+is%3Amerged).
 
 <details>
-<summary>Curated lists (41)</summary>
+<summary>Curated lists (33)</summary>
 
 - **[TensorBlock awesome-mcp-servers](https://github.com/TensorBlock/awesome-mcp-servers)**: 5 merged ([#3825](https://github.com/TensorBlock/awesome-mcp-servers/pull/3825), [#3944](https://github.com/TensorBlock/awesome-mcp-servers/pull/3944), [#3955](https://github.com/TensorBlock/awesome-mcp-servers/pull/3955), [#4905](https://github.com/TensorBlock/awesome-mcp-servers/pull/4905), [#5444](https://github.com/TensorBlock/awesome-mcp-servers/pull/5444)), listing mesh2cad, usb-rea, behave and iotaudit.
 - **[awesome-mcp-list](https://github.com/MobinX/awesome-mcp-list)**: 4 landed ([#840](https://github.com/MobinX/awesome-mcp-list/pull/840), [#889](https://github.com/MobinX/awesome-mcp-list/pull/889), [#1000](https://github.com/MobinX/awesome-mcp-list/pull/1000), [#1211](https://github.com/MobinX/awesome-mcp-list/pull/1211)), iotaudit, usb-rea and mesh2cad (direct commits for conflicts).
@@ -96,34 +84,26 @@
 - **[awesome-security-agent-harnesses](https://github.com/Ed-Marcavage/awesome-security-agent-harnesses)**: 2 merged ([#12](https://github.com/Ed-Marcavage/awesome-security-agent-harnesses/pull/12), [#25](https://github.com/Ed-Marcavage/awesome-security-agent-harnesses/pull/25)), usb-rea and iotaudit.
 - **[awesome-homelab](https://github.com/Minh141120/awesome-homelab)**: 1 merged ([#16](https://github.com/Minh141120/awesome-homelab/pull/16)), iotaudit.
 - **[awesome-iot-and-hardware-security](https://github.com/kayranfatih/awesome-iot-and-hardware-security)**: 2 merged ([#3](https://github.com/kayranfatih/awesome-iot-and-hardware-security/pull/3), [#4](https://github.com/kayranfatih/awesome-iot-and-hardware-security/pull/4)), usb-rea and iotaudit.
-- **[OSSDrop](https://github.com/OSSDrop/OSSDrop)**: 5 merged ([#114](https://github.com/OSSDrop/OSSDrop/pull/114), [#121](https://github.com/OSSDrop/OSSDrop/pull/121), [#125](https://github.com/OSSDrop/OSSDrop/pull/125), [#130](https://github.com/OSSDrop/OSSDrop/pull/130), [#135](https://github.com/OSSDrop/OSSDrop/pull/135)), behave, usb-rea, truediscount, ShrinkWatch EU and iotaudit.
+- **[OSSDrop](https://github.com/OSSDrop/OSSDrop)**: 5 merged ([#114](https://github.com/OSSDrop/OSSDrop/pull/114), [#121](https://github.com/OSSDrop/OSSDrop/pull/121), [#125](https://github.com/OSSDrop/OSSDrop/pull/125), [#130](https://github.com/OSSDrop/OSSDrop/pull/130), [#135](https://github.com/OSSDrop/OSSDrop/pull/135)), behave, usb-rea and iotaudit.
 - **[mcpHQ awesome-mcp-servers](https://github.com/mcpHQ/awesome-mcp-servers)**: 3 merged ([#752](https://github.com/mcpHQ/awesome-mcp-servers/pull/752), [#753](https://github.com/mcpHQ/awesome-mcp-servers/pull/753), [#803](https://github.com/mcpHQ/awesome-mcp-servers/pull/803)), iotaudit and behave.
 - **[awesome-iot (HQarroum)](https://github.com/HQarroum/awesome-iot)**: 1 merged ([#165](https://github.com/HQarroum/awesome-iot/pull/165)), usb-rea.
 - **[toolsdk-mcp-registry](https://github.com/toolsdk-ai/toolsdk-mcp-registry)**: 3 merged ([#1095](https://github.com/toolsdk-ai/toolsdk-mcp-registry/pull/1095), [#1371](https://github.com/toolsdk-ai/toolsdk-mcp-registry/pull/1371), [#1383](https://github.com/toolsdk-ai/toolsdk-mcp-registry/pull/1383)), usb-rea, iotaudit and behave.
-- **[personal-finance-awesome](https://github.com/ashishb/personal-finance-awesome)**: 1 merged ([#85](https://github.com/ashishb/personal-finance-awesome/pull/85)), truediscount.
 - **[Awesome-MCP-ZH](https://github.com/yzfly/Awesome-MCP-ZH)**: 1 merged ([#1037](https://github.com/yzfly/Awesome-MCP-ZH/pull/1037)), usb-rea.
-- **[xszn.github.io](https://github.com/xszn/xszn.github.io)**: 2 merged ([#15](https://github.com/xszn/xszn.github.io/pull/15), [#18](https://github.com/xszn/xszn.github.io/pull/18)), shrinkwatch-eu and truediscount.
 - **[awesome-mcp-servers-devops](https://github.com/WagnerAgent/awesome-mcp-servers-devops)**: 1 merged ([#136](https://github.com/WagnerAgent/awesome-mcp-servers-devops/pull/136)), behave.
 - **[osint_stuff_tool_collection](https://github.com/cipher387/osint_stuff_tool_collection)**: 1 merged ([#300](https://github.com/cipher387/osint_stuff_tool_collection/pull/300)), EU Grants Scraper.
 - **[awesome-windows](https://github.com/thechampagne/awesome-windows)**: 1 merged ([#151](https://github.com/thechampagne/awesome-windows/pull/151)), PanelOS.
-- **[awesome-consumer-protection](https://github.com/O957/awesome-consumer-protection)**: 2 merged ([#29](https://github.com/O957/awesome-consumer-protection/pull/29), [#30](https://github.com/O957/awesome-consumer-protection/pull/30)), shrinkwatch-eu and truediscount.
 - **[awesome-reverse-engineer-anything](https://github.com/AIshihzong/awesome-reverse-engineer-anything)**: 1 merged ([#47](https://github.com/AIshihzong/awesome-reverse-engineer-anything/pull/47)), usb-rea.
 - **[awesome-ai-devtools](https://github.com/yeaight7/awesome-ai-devtools)**: 2 merged ([#108](https://github.com/yeaight7/awesome-ai-devtools/pull/108), [#110](https://github.com/yeaight7/awesome-ai-devtools/pull/110)), usb-rea and behave.
-- **[awesome-chrome](https://github.com/xyNNN/awesome-chrome)**: 1 merged ([#206](https://github.com/xyNNN/awesome-chrome/pull/206)), shrinkwatch-eu.
 - **[Awesome-MCP-Servers (AIAnytime)](https://github.com/AIAnytime/Awesome-MCP-Servers)**: 4 merged ([#492](https://github.com/AIAnytime/Awesome-MCP-Servers/pull/492), [#493](https://github.com/AIAnytime/Awesome-MCP-Servers/pull/493), [#499](https://github.com/AIAnytime/Awesome-MCP-Servers/pull/499), [#544](https://github.com/AIAnytime/Awesome-MCP-Servers/pull/544)), iotaudit, behave and usb-rea.
 - **[awesome-ai-reverse-engineering](https://github.com/DiscoverBox/awesome-ai-reverse-engineering)**: 1 merged ([#9](https://github.com/DiscoverBox/awesome-ai-reverse-engineering/pull/9)), usb-rea.
 
 - **[awesome-mcp (abordage)](https://github.com/abordage/awesome-mcp)**: 2 merged ([#284](https://github.com/abordage/awesome-mcp/pull/284), [#288](https://github.com/abordage/awesome-mcp/pull/288)) and iotaudit.
-- **[Awesome-Black-Friday-Cyber-Monday-deals](https://github.com/twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals)**: 1 merged ([#820](https://github.com/twf-nikhila/Awesome-Black-Friday-Cyber-Monday-deals/pull/820)), truediscount.
 - **[awesome-reverse-engineering (vvs1off)](https://github.com/vvs1off/awesome-reverse-engineering)**: 1 merged ([#1](https://github.com/vvs1off/awesome-reverse-engineering/pull/1)), usb-rea.
 - **[awesome-learning](https://github.com/mfaisalkhatri/awesome-learning)**: 1 merged ([#495](https://github.com/mfaisalkhatri/awesome-learning/pull/495)), behave.
 - **[awesome-cybersecurity-agentic-ai](https://github.com/raphabot/awesome-cybersecurity-agentic-ai)**: 1 merged ([#121](https://github.com/raphabot/awesome-cybersecurity-agentic-ai/pull/121)), iotaudit.
 - **[awesome-lead-generation](https://github.com/adops-tool/awesome-lead-generation)**: 1 merged ([#44](https://github.com/adops-tool/awesome-lead-generation/pull/44)), Remote Jobs Scraper.
 - **[awesome-mqtt](https://github.com/awesome-mqtt/awesome-mqtt)**: 1 merged ([#195](https://github.com/awesome-mqtt/awesome-mqtt/pull/195)), iotaudit.
 - **[awesome-mechanical-engineering](https://github.com/awelist/awesome-mechanical-engineering)**: 1 merged ([#45](https://github.com/awelist/awesome-mechanical-engineering/pull/45)), mesh2cad.
-- **[european-alternatives.eu-free-open-source](https://github.com/BEKO2210/european-alternatives.eu-free-open-source)**: 1 merged ([#123](https://github.com/BEKO2210/european-alternatives.eu-free-open-source/pull/123)), truediscount.
-- **[The-Most-Useful-Websites-and-Web-Apps](https://github.com/vidhyav656/The-Most-Useful-Websites-and-Web-Apps)**: 1 merged ([#42](https://github.com/vidhyav656/The-Most-Useful-Websites-and-Web-Apps/pull/42)), truediscount.
-- **[awesome-food](https://github.com/jzarca01/awesome-food)**: 1 merged ([#36](https://github.com/jzarca01/awesome-food/pull/36)), shrinkwatch-eu.
 - **[awesome-cad](https://github.com/mlightcad/awesome-cad)**: 1 merged ([#27](https://github.com/mlightcad/awesome-cad/pull/27)), mesh2cad.
 - **[awesome-cad-agent](https://github.com/mlightcad/awesome-cad-agent)**: 1 merged ([#1](https://github.com/mlightcad/awesome-cad-agent/pull/1)), mesh2cad.
 </details>

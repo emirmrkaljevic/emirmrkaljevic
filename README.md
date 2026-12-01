@@ -52,7 +52,7 @@
 - [Kando](https://github.com/kando-menu/kando) · [1 merged PR](https://github.com/kando-menu/kando/pulls?q=is%3Apr+author%3Aemirmrkaljevic+is%3Amerged)
 
 <details>
-<summary>Curated lists (34)</summary>
+<summary>Curated lists (35)</summary>
 
 - **[TensorBlock awesome-mcp-servers](https://github.com/TensorBlock/awesome-mcp-servers)**: 5 merged ([#3825](https://github.com/TensorBlock/awesome-mcp-servers/pull/3825), [#3944](https://github.com/TensorBlock/awesome-mcp-servers/pull/3944), [#3955](https://github.com/TensorBlock/awesome-mcp-servers/pull/3955), [#4905](https://github.com/TensorBlock/awesome-mcp-servers/pull/4905), [#5444](https://github.com/TensorBlock/awesome-mcp-servers/pull/5444)), listing mesh2cad, usb-rea, behave and iotaudit.
 - **[awesome-mcp-list](https://github.com/MobinX/awesome-mcp-list)**: 4 landed ([#840](https://github.com/MobinX/awesome-mcp-list/pull/840), [#889](https://github.com/MobinX/awesome-mcp-list/pull/889), [#1000](https://github.com/MobinX/awesome-mcp-list/pull/1000), [#1211](https://github.com/MobinX/awesome-mcp-list/pull/1211)), iotaudit, usb-rea and mesh2cad (direct commits for conflicts).
@@ -89,6 +89,7 @@
 - **[awesome-mechanical-engineering](https://github.com/awelist/awesome-mechanical-engineering)**: 1 merged ([#45](https://github.com/awelist/awesome-mechanical-engineering/pull/45)), mesh2cad.
 - **[awesome-cad](https://github.com/mlightcad/awesome-cad)**: 1 merged ([#27](https://github.com/mlightcad/awesome-cad/pull/27)), mesh2cad.
 - **[awesome-cad-agent](https://github.com/mlightcad/awesome-cad-agent)**: 1 merged ([#1](https://github.com/mlightcad/awesome-cad-agent/pull/1)), mesh2cad.
+- **[awesome-cybersecurity-MCP](https://github.com/JoasASantos/awesome-cybersecurity-MCP)**: 1 merged ([#5](https://github.com/JoasASantos/awesome-cybersecurity-MCP/pull/5)), iotaudit.
 </details>
 
 ### Beyond open source

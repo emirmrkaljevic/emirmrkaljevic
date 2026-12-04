@@ -41,7 +41,7 @@
 
 ### Contributions
 
-- [uutils coreutils](https://github.com/uutils/coreutils) · [32 merged PRs](https://github.com/uutils/coreutils/pulls?q=is%3Apr+author%3Aemirmrkaljevic+is%3Amerged) · [39 bugs](https://github.com/uutils/coreutils/issues?q=is%3Aissue+author%3Aemirmrkaljevic) found with [behave](https://github.com/emirmrkaljevic/behave)
+- [uutils coreutils](https://github.com/uutils/coreutils) · [33 merged PRs](https://github.com/uutils/coreutils/pulls?q=is%3Apr+author%3Aemirmrkaljevic+is%3Amerged) · [39 bugs](https://github.com/uutils/coreutils/issues?q=is%3Aissue+author%3Aemirmrkaljevic) found with [behave](https://github.com/emirmrkaljevic/behave)
 - [ESPnet](https://github.com/espnet/espnet) · [9 merged PRs](https://github.com/espnet/espnet/pulls?q=is%3Apr+author%3Aemirmrkaljevic+is%3Amerged)
 - [Trafilatura](https://github.com/adbar/trafilatura) · [4 merged PRs](https://github.com/adbar/trafilatura/pulls?q=is%3Apr+author%3Aemirmrkaljevic+is%3Amerged)
 - [uutils diffutils](https://github.com/uutils/diffutils) · [4 merged PRs](https://github.com/uutils/diffutils/pulls?q=is%3Apr+author%3Aemirmrkaljevic+is%3Amerged)

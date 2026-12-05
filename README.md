@@ -51,15 +51,16 @@
 - [uutils sed](https://github.com/uutils/sed) · [1 merged PR](https://github.com/uutils/sed/pulls?q=is%3Apr+author%3Aemirmrkaljevic+is%3Amerged)
 - [Kando](https://github.com/kando-menu/kando) · [1 merged PR](https://github.com/kando-menu/kando/pulls?q=is%3Apr+author%3Aemirmrkaljevic+is%3Amerged)
 - [fx](https://github.com/antonmedv/fx) · [1 merged PR](https://github.com/antonmedv/fx/pulls?q=is%3Apr+author%3Aemirmrkaljevic+is%3Amerged)
-- [Miller](https://github.com/johnkerl/miller) · [1 merged PR](https://github.com/johnkerl/miller/pulls?q=is%3Apr+author%3Aemirmrkaljevic+is%3Amerged)
+- [Miller](https://github.com/johnkerl/miller) · [2 merged PRs](https://github.com/johnkerl/miller/pulls?q=is%3Apr+author%3Aemirmrkaljevic+is%3Amerged)
 
 <details>
-<summary>Curated lists (39)</summary>
+<summary>Curated lists (40)</summary>
 
 - **[TensorBlock awesome-mcp-servers](https://github.com/TensorBlock/awesome-mcp-servers)**: 5 merged ([#3825](https://github.com/TensorBlock/awesome-mcp-servers/pull/3825), [#3944](https://github.com/TensorBlock/awesome-mcp-servers/pull/3944), [#3955](https://github.com/TensorBlock/awesome-mcp-servers/pull/3955), [#4905](https://github.com/TensorBlock/awesome-mcp-servers/pull/4905), [#5444](https://github.com/TensorBlock/awesome-mcp-servers/pull/5444)), listing mesh2cad, usb-rea, behave and iotaudit.
 - **[awesome-mcp-list](https://github.com/MobinX/awesome-mcp-list)**: 4 landed ([#840](https://github.com/MobinX/awesome-mcp-list/pull/840), [#889](https://github.com/MobinX/awesome-mcp-list/pull/889), [#1000](https://github.com/MobinX/awesome-mcp-list/pull/1000), [#1211](https://github.com/MobinX/awesome-mcp-list/pull/1211)), iotaudit, usb-rea and mesh2cad (direct commits for conflicts).
 - **[awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers)**: 2 merged ([#16364](https://github.com/punkpeye/awesome-mcp-servers/pull/16364), [#16367](https://github.com/punkpeye/awesome-mcp-servers/pull/16367)), usb-rea and mesh2cad.
 - **[awesome-reverse-engineering](https://github.com/morluto/awesome-reverse-engineering)**: 1 merged ([#13](https://github.com/morluto/awesome-reverse-engineering/pull/13)), usb-rea.
+- **[Awesome-MCP](https://github.com/Albertchamberlain/Awesome-MCP)**: 1 merged ([#148](https://github.com/Albertchamberlain/Awesome-MCP/pull/148)), usb-rea.
 - **[awesome-testing](https://github.com/TheJambo/awesome-testing)**: 1 merged ([#299](https://github.com/TheJambo/awesome-testing/pull/299)), behave.
 - **[awesome-iot](https://github.com/phodal/awesome-iot)**: 2 merged ([#191](https://github.com/phodal/awesome-iot/pull/191), [#193](https://github.com/phodal/awesome-iot/pull/193)), iotaudit and usb-rea.
 - **[awesome-embedded-security](https://github.com/hexsecs/awesome-embedded-security)**: 1 merged ([#78](https://github.com/hexsecs/awesome-embedded-security/pull/78)), usb-rea.

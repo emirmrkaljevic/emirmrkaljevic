@@ -52,6 +52,7 @@
 - [Kando](https://github.com/kando-menu/kando) · [1 merged PR](https://github.com/kando-menu/kando/pulls?q=is%3Apr+author%3Aemirmrkaljevic+is%3Amerged)
 - [fx](https://github.com/antonmedv/fx) · [1 merged PR](https://github.com/antonmedv/fx/pulls?q=is%3Apr+author%3Aemirmrkaljevic+is%3Amerged)
 - [Miller](https://github.com/johnkerl/miller) · [4 merged PRs](https://github.com/johnkerl/miller/pulls?q=is%3Apr+author%3Aemirmrkaljevic+is%3Amerged)
+- [BlackArch](https://github.com/BlackArch/blackarch) · [1 merged PR](https://github.com/BlackArch/blackarch/pulls?q=is%3Apr+author%3Aemirmrkaljevic+is%3Amerged)
 
 <details>
 <summary>Curated lists (40)</summary>

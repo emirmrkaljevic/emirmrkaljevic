@@ -43,7 +43,7 @@
 
 - [uutils coreutils](https://github.com/uutils/coreutils) · [33 merged PRs](https://github.com/uutils/coreutils/pulls?q=is%3Apr+author%3Aemirmrkaljevic+is%3Amerged) · [39 bugs](https://github.com/uutils/coreutils/issues?q=is%3Aissue+author%3Aemirmrkaljevic) found with [behave](https://github.com/emirmrkaljevic/behave)
 - [ESPnet](https://github.com/espnet/espnet) · [9 merged PRs](https://github.com/espnet/espnet/pulls?q=is%3Apr+author%3Aemirmrkaljevic+is%3Amerged)
-- [Trafilatura](https://github.com/adbar/trafilatura) · [4 merged PRs](https://github.com/adbar/trafilatura/pulls?q=is%3Apr+author%3Aemirmrkaljevic+is%3Amerged)
+- [Trafilatura](https://github.com/adbar/trafilatura) · [5 merged PRs](https://github.com/adbar/trafilatura/pulls?q=is%3Apr+author%3Aemirmrkaljevic+is%3Amerged)
 - [uutils diffutils](https://github.com/uutils/diffutils) · [4 merged PRs](https://github.com/uutils/diffutils/pulls?q=is%3Apr+author%3Aemirmrkaljevic+is%3Amerged)
 - [webvtt-py](https://github.com/glut23/webvtt-py) · [3 merged PRs](https://github.com/glut23/webvtt-py/pulls?q=is%3Apr+author%3Aemirmrkaljevic+is%3Amerged)
 - [uutils procps](https://github.com/uutils/procps) · [2 merged PRs](https://github.com/uutils/procps/pulls?q=is%3Apr+author%3Aemirmrkaljevic+is%3Amerged)
@@ -55,7 +55,7 @@
 - [BlackArch](https://github.com/BlackArch/blackarch) · [1 merged PR](https://github.com/BlackArch/blackarch/pulls?q=is%3Apr+author%3Aemirmrkaljevic+is%3Amerged)
 
 <details>
-<summary>Curated lists (40)</summary>
+<summary>Curated lists (41)</summary>
 
 - **[TensorBlock awesome-mcp-servers](https://github.com/TensorBlock/awesome-mcp-servers)**: 5 merged ([#3825](https://github.com/TensorBlock/awesome-mcp-servers/pull/3825), [#3944](https://github.com/TensorBlock/awesome-mcp-servers/pull/3944), [#3955](https://github.com/TensorBlock/awesome-mcp-servers/pull/3955), [#4905](https://github.com/TensorBlock/awesome-mcp-servers/pull/4905), [#5444](https://github.com/TensorBlock/awesome-mcp-servers/pull/5444)), listing mesh2cad, usb-rea, behave and iotaudit.
 - **[awesome-mcp-list](https://github.com/MobinX/awesome-mcp-list)**: 4 landed ([#840](https://github.com/MobinX/awesome-mcp-list/pull/840), [#889](https://github.com/MobinX/awesome-mcp-list/pull/889), [#1000](https://github.com/MobinX/awesome-mcp-list/pull/1000), [#1211](https://github.com/MobinX/awesome-mcp-list/pull/1211)), iotaudit, usb-rea and mesh2cad (direct commits for conflicts).
@@ -98,6 +98,7 @@
 - **[awesome-open-hardware](https://github.com/delftopenhardware/awesome-open-hardware)**: 1 merged ([#46](https://github.com/delftopenhardware/awesome-open-hardware/pull/46)), mesh2cad.
 - **[awesome-ai4cad](https://github.com/gudo7208/awesome-ai4cad)**: 1 merged ([#13](https://github.com/gudo7208/awesome-ai4cad/pull/13)), mesh2cad.
 - **[Am0rphous Awesome](https://github.com/Am0rphous/Awesome)**: 1 merged ([#40](https://github.com/Am0rphous/Awesome/pull/40)), iotaudit.
+- **[awesome-cadquery](https://github.com/CadQuery/awesome-cadquery)**: 1 merged ([#17](https://github.com/CadQuery/awesome-cadquery/pull/17)), mesh2cad.
 
 </details>
 

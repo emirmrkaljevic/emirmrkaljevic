@@ -45,7 +45,7 @@
 - [ESPnet](https://github.com/espnet/espnet) · [9 merged PRs](https://github.com/espnet/espnet/pulls?q=is%3Apr+author%3Aemirmrkaljevic+is%3Amerged)
 - [Trafilatura](https://github.com/adbar/trafilatura) · [5 merged PRs](https://github.com/adbar/trafilatura/pulls?q=is%3Apr+author%3Aemirmrkaljevic+is%3Amerged)
 - [uutils diffutils](https://github.com/uutils/diffutils) · [4 merged PRs](https://github.com/uutils/diffutils/pulls?q=is%3Apr+author%3Aemirmrkaljevic+is%3Amerged)
-- [webvtt-py](https://github.com/glut23/webvtt-py) · [3 merged PRs](https://github.com/glut23/webvtt-py/pulls?q=is%3Apr+author%3Aemirmrkaljevic+is%3Amerged)
+- [webvtt-py](https://github.com/glut23/webvtt-py) · [4 merged PRs](https://github.com/glut23/webvtt-py/pulls?q=is%3Apr+author%3Aemirmrkaljevic+is%3Amerged)
 - [uutils procps](https://github.com/uutils/procps) · [2 merged PRs](https://github.com/uutils/procps/pulls?q=is%3Apr+author%3Aemirmrkaljevic+is%3Amerged)
 - [uutils findutils](https://github.com/uutils/findutils) · [2 merged PRs](https://github.com/uutils/findutils/pulls?q=is%3Apr+author%3Aemirmrkaljevic+is%3Amerged)
 - [uutils sed](https://github.com/uutils/sed) · [1 merged PR](https://github.com/uutils/sed/pulls?q=is%3Apr+author%3Aemirmrkaljevic+is%3Amerged)

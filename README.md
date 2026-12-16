@@ -41,13 +41,13 @@
 
 ### Contributions
 
-- [uutils coreutils](https://github.com/uutils/coreutils) · [33 merged PRs](https://github.com/uutils/coreutils/pulls?q=is%3Apr+author%3Aemirmrkaljevic+is%3Amerged) · [39 bugs](https://github.com/uutils/coreutils/issues?q=is%3Aissue+author%3Aemirmrkaljevic) found with [behave](https://github.com/emirmrkaljevic/behave)
+- [uutils coreutils](https://github.com/uutils/coreutils) · [35 merged PRs](https://github.com/uutils/coreutils/pulls?q=is%3Apr+author%3Aemirmrkaljevic+is%3Amerged) · [39 bugs](https://github.com/uutils/coreutils/issues?q=is%3Aissue+author%3Aemirmrkaljevic) found with [behave](https://github.com/emirmrkaljevic/behave)
 - [ESPnet](https://github.com/espnet/espnet) · [9 merged PRs](https://github.com/espnet/espnet/pulls?q=is%3Apr+author%3Aemirmrkaljevic+is%3Amerged)
 - [Trafilatura](https://github.com/adbar/trafilatura) · [5 merged PRs](https://github.com/adbar/trafilatura/pulls?q=is%3Apr+author%3Aemirmrkaljevic+is%3Amerged)
 - [uutils diffutils](https://github.com/uutils/diffutils) · [4 merged PRs](https://github.com/uutils/diffutils/pulls?q=is%3Apr+author%3Aemirmrkaljevic+is%3Amerged)
 - [webvtt-py](https://github.com/glut23/webvtt-py) · [4 merged PRs](https://github.com/glut23/webvtt-py/pulls?q=is%3Apr+author%3Aemirmrkaljevic+is%3Amerged)
 - [uutils procps](https://github.com/uutils/procps) · [2 merged PRs](https://github.com/uutils/procps/pulls?q=is%3Apr+author%3Aemirmrkaljevic+is%3Amerged)
-- [uutils findutils](https://github.com/uutils/findutils) · [2 merged PRs](https://github.com/uutils/findutils/pulls?q=is%3Apr+author%3Aemirmrkaljevic+is%3Amerged)
+- [uutils findutils](https://github.com/uutils/findutils) · [3 merged PRs](https://github.com/uutils/findutils/pulls?q=is%3Apr+author%3Aemirmrkaljevic+is%3Amerged)
 - [uutils sed](https://github.com/uutils/sed) · [1 merged PR](https://github.com/uutils/sed/pulls?q=is%3Apr+author%3Aemirmrkaljevic+is%3Amerged)
 - [Kando](https://github.com/kando-menu/kando) · [1 merged PR](https://github.com/kando-menu/kando/pulls?q=is%3Apr+author%3Aemirmrkaljevic+is%3Amerged)
 - [fx](https://github.com/antonmedv/fx) · [1 merged PR](https://github.com/antonmedv/fx/pulls?q=is%3Apr+author%3Aemirmrkaljevic+is%3Amerged)

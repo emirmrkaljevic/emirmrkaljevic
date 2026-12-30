@@ -15,7 +15,7 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/emirmrkaljevic/usb-rea"><img src="./assets/projects/usb-rea.jpg" width="100%" alt="usb-rea terminal demo: recovered fan protocol and generated driver" /></a>
+      <a href="https://github.com/emirmrkaljevic/usb-rea"><img src="./assets/projects/usb-rea.jpg" width="100%" alt="usb-rea local browser UI: mouse control panel and inferred packet bytes" /></a>
       <p><b><a href="https://github.com/emirmrkaljevic/usb-rea">usb-rea</a></b> <a href="https://github.com/emirmrkaljevic/usb-rea/stargazers"><img src="https://img.shields.io/github/stars/emirmrkaljevic/usb-rea?style=flat&label=%E2%98%85&color=d4a843" alt="stars" /></a><br />
       point it at a USB gadget that only works with a vendor app. It captures the traffic, works out the protocol and writes an open Python/libusb driver. CLI and MCP server.</p>
     </td>

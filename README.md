@@ -55,7 +55,7 @@
 - [BlackArch](https://github.com/BlackArch/blackarch) · [1 merged PR](https://github.com/BlackArch/blackarch/pulls?q=is%3Apr+author%3Aemirmrkaljevic+is%3Amerged)
 
 <details>
-<summary>Curated lists (45)</summary>
+<summary>Curated lists (47)</summary>
 
 - **[TensorBlock awesome-mcp-servers](https://github.com/TensorBlock/awesome-mcp-servers)**: 5 merged ([#3825](https://github.com/TensorBlock/awesome-mcp-servers/pull/3825), [#3944](https://github.com/TensorBlock/awesome-mcp-servers/pull/3944), [#3955](https://github.com/TensorBlock/awesome-mcp-servers/pull/3955), [#4905](https://github.com/TensorBlock/awesome-mcp-servers/pull/4905), [#5444](https://github.com/TensorBlock/awesome-mcp-servers/pull/5444)), listing mesh2cad, usb-rea, behave and iotaudit.
 - **[awesome-mcp-list](https://github.com/MobinX/awesome-mcp-list)**: 4 landed ([#840](https://github.com/MobinX/awesome-mcp-list/pull/840), [#889](https://github.com/MobinX/awesome-mcp-list/pull/889), [#1000](https://github.com/MobinX/awesome-mcp-list/pull/1000), [#1211](https://github.com/MobinX/awesome-mcp-list/pull/1211)), iotaudit, usb-rea and mesh2cad (direct commits for conflicts).
@@ -103,6 +103,8 @@
 - **[Awesome-Embedded](https://github.com/nhivp/Awesome-Embedded)**: 1 merged ([#87](https://github.com/nhivp/Awesome-Embedded/pull/87)), usb-rea.
 - **[awesome-networking](https://github.com/nyquist/awesome-networking)**: 1 merged ([#64](https://github.com/nyquist/awesome-networking/pull/64)), iotaudit.
 - **[Awesome-Hardware-and-IoT-Hacking](https://github.com/JoasASantos/Awesome-Hardware-and-IoT-Hacking)**: 1 merged ([#2](https://github.com/JoasASantos/Awesome-Hardware-and-IoT-Hacking/pull/2)), usb-rea.
+- **[mcpm.sh](https://github.com/pathintegral-institute/mcpm.sh)**: 1 merged ([#582](https://github.com/pathintegral-institute/mcpm.sh/pull/582)), iotaudit.
+- **[ForensicsTools](https://github.com/mesquidar/ForensicsTools)**: 1 merged ([#27](https://github.com/mesquidar/ForensicsTools/pull/27)), iotaudit.
 
 </details>
 
